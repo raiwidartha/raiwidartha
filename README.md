@@ -22,7 +22,7 @@
 ### 👨‍🏫 About Me
 - 🏛️ **Lecturer** in **D4 TRPL** (Teknologi Rekayasa Perangkat Lunak) at **Politeknik Negeri Bali (PNB)**.
 - 💻 **Focus**: Software Engineering, Mobile & Web App Architecture, AI-driven applications.
-- 🎯 **Current Projects**: Asisten Tani Pintar (Specialized Rice Agri AI), Quiz with AI Assistant, Kakao Assistant (Smart Cocoa AI Advisor), VoxLuna-AI, Knowledge Management Systems.
+- 🎯 **Current Projects**: SubGate Gateway, Asisten Tani Pintar (Specialized Rice Agri AI), Quiz with AI Assistant, Kakao Assistant (Smart Cocoa AI Advisor), VoxLuna-AI, Knowledge Management Systems.
 
 ---
 
