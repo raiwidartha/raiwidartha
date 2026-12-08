@@ -73,16 +73,14 @@
 <summary><h4 style="display:inline">🍫 Kakao Assistant</h4></summary>
 <br/>
 <p align="center">
-  <img src="assets/previews/kakao_assistant/01_splash_welcome.png?v=20261017c" width="23%" alt="App Splash Screen"/>
+  <img src="assets/previews/kakao_assistant/01_chat_consultation.png?v=20261209" width="28%" alt="Farmer Chat Consultation"/>
   &nbsp;
-  <img src="assets/previews/kakao_assistant/02_chat_consultation.png?v=20261017c" width="23%" alt="Farmer Chat Consultation"/>
+  <img src="assets/previews/kakao_assistant/02_multimodal_diagnosis.png?v=20261209" width="28%" alt="Multimodal Disease Diagnosis"/>
   &nbsp;
-  <img src="assets/previews/kakao_assistant/03_multimodal_diagnosis.png?v=20261017c" width="23%" alt="Multimodal Disease Diagnosis"/>
-  &nbsp;
-  <img src="assets/previews/kakao_assistant/04_research_metrics.png?v=20261017c" width="23%" alt="Research Metrics & Latency Dashboard"/>
+  <img src="assets/previews/kakao_assistant/03_research_metrics.png?v=20261209" width="28%" alt="Research Metrics & Latency Dashboard"/>
 </p>
 <p align="center">
-  <sub><b>Fig 2.1:</b> Welcome Onboarding • <b>Fig 2.2:</b> Agronomic Consultation Chat • <b>Fig 2.3:</b> Multimodal Cocoa Disease Diagnosis (PBK/VSD) • <b>Fig 2.4:</b> Live Research Metrics & CSAT Evaluation</sub>
+  <sub><b>Fig 2.1:</b> Agronomic Consultation Chat • <b>Fig 2.2:</b> Multimodal Cocoa Disease Diagnosis (PBK/VSD) • <b>Fig 2.3:</b> Live Research Metrics & CSAT Evaluation</sub>
 </p>
 </details>
 
@@ -90,13 +88,13 @@
 <summary><h4 style="display:inline">🌱 AsistenTaniPintar</h4></summary>
 <br/>
 <p align="center">
-  <img src="assets/previews/asisten_tani/01_onboarding.png?v=20261017c" width="23%" alt="App Onboarding"/>
+  <img src="assets/previews/asisten_tani/01_onboarding.png?v=20261209" width="23%" alt="App Onboarding"/>
   &nbsp;
-  <img src="assets/previews/asisten_tani/02_crop_consultation.png?v=20261017c" width="23%" alt="Fertilizer & Crop Consultation"/>
+  <img src="assets/previews/asisten_tani/02_crop_consultation.png?v=20261209" width="23%" alt="Fertilizer & Crop Consultation"/>
   &nbsp;
-  <img src="assets/previews/asisten_tani/03_pest_disease_diagnosis.png?v=20261017c" width="23%" alt="Pest & Disease Diagnosis"/>
+  <img src="assets/previews/asisten_tani/03_pest_disease_diagnosis.png?v=20261209" width="23%" alt="Pest & Disease Diagnosis"/>
   &nbsp;
-  <img src="assets/previews/asisten_tani/04_consultation_history.png?v=20261017c" width="23%" alt="Consultation Log History"/>
+  <img src="assets/previews/asisten_tani/04_consultation_history.png?v=20261209" width="23%" alt="Consultation Log History"/>
 </p>
 <p align="center">
   <sub><b>Fig 3.1:</b> Welcome Onboarding • <b>Fig 3.2:</b> Rice Fertilizer Consultation • <b>Fig 3.3:</b> Brown Spot Leaf Diagnosis • <b>Fig 3.4:</b> Log & History Sync</sub>
